@@ -1,0 +1,82 @@
+2026-06-18T09:25:19.436+05:30  INFO 31060 --- [appverse-ai] [main] com.wipro.AppverseAiApplication          : Starting AppverseAiApplication using Java 21.0.3 with PID 31060 (C:\Users\HA20695868\Documents\workspace-spring-tool-suite-4-4.23.1.RELEASE\appverse-ai\target\classes started by HA20695868 in C:\Users\HA20695868\Documents\workspace-spring-tool-suite-4-4.23.1.RELEASE\appverse-ai)
+2026-06-18T09:25:19.453+05:30 DEBUG 31060 --- [appverse-ai] [main] com.wipro.AppverseAiApplication          : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-06-18T09:25:19.454+05:30  INFO 31060 --- [appverse-ai] [main] com.wipro.AppverseAiApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-18T09:25:20.915+05:30  INFO 31060 --- [appverse-ai] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-18T09:25:21.102+05:30  INFO 31060 --- [appverse-ai] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 165 ms. Found 8 JPA repository interfaces.
+2026-06-18T09:25:22.017+05:30  INFO 31060 --- [appverse-ai] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-18T09:25:22.033+05:30  INFO 31060 --- [appverse-ai] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-18T09:25:22.033+05:30  INFO 31060 --- [appverse-ai] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-06-18T09:25:22.132+05:30  INFO 31060 --- [appverse-ai] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-18T09:25:22.133+05:30  INFO 31060 --- [appverse-ai] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2573 ms
+2026-06-18T09:25:22.385+05:30  INFO 31060 --- [appverse-ai] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-18T09:25:22.560+05:30  INFO 31060 --- [appverse-ai] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-06-18T09:25:22.650+05:30  INFO 31060 --- [appverse-ai] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-18T09:25:23.241+05:30  INFO 31060 --- [appverse-ai] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-18T09:25:23.304+05:30  INFO 31060 --- [appverse-ai] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-18T09:25:23.757+05:30  INFO 31060 --- [appverse-ai] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@40017e98
+2026-06-18T09:25:23.761+05:30  INFO 31060 --- [appverse-ai] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-18T09:25:23.888+05:30  WARN 31060 --- [appverse-ai] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-18T09:25:23.891+05:30  WARN 31060 --- [appverse-ai] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-06-18T09:25:26.095+05:30  INFO 31060 --- [appverse-ai] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-18T09:25:26.319+05:30  INFO 31060 --- [appverse-ai] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-18T09:25:26.900+05:30 DEBUG 31060 --- [appverse-ai] [main] com.wipro.filter.JwtAuthFilter           : Filter 'jwtAuthFilter' configured for use
+2026-06-18T09:25:27.182+05:30  WARN 31060 --- [appverse-ai] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-18T09:25:27.721+05:30  INFO 31060 --- [appverse-ai] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@cc3fc5c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2aac60b, org.springframework.security.web.context.SecurityContextHolderFilter@5c94d4b8, org.springframework.security.web.header.HeaderWriterFilter@27f6e2c3, org.springframework.web.filter.CorsFilter@173602c0, org.springframework.security.web.authentication.logout.LogoutFilter@7fe40b9f, com.wipro.filter.JwtAuthFilter@3358805a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@308d8de8, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7c08461b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@fdeec12, org.springframework.security.web.session.SessionManagementFilter@49522bdf, org.springframework.security.web.access.ExceptionTranslationFilter@1fa8a4f7, org.springframework.security.web.access.intercept.AuthorizationFilter@1043c493]
+2026-06-18T09:25:28.150+05:30  INFO 31060 --- [appverse-ai] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-06-18T09:25:28.156+05:30  INFO 31060 --- [appverse-ai] [main] com.wipro.AppverseAiApplication          : Started AppverseAiApplication in 9.554 seconds (process running for 10.675)
+2026-06-18T09:37:16.458+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18T09:37:16.475+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-18T09:37:16.539+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 60 ms
+2026-06-18T09:37:16.600+05:30  WARN 31060 --- [appverse-ai] [http-nio-8080-exec-6] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/api/apps/trending' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-06-18T09:37:17.562+05:30  WARN 31060 --- [appverse-ai] [http-nio-8080-exec-7] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/api/apps/trending' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-06-18T09:37:17.609+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-7] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T09:37:17.609+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-9] c.w.service.impl.CategoryServiceImpl     : Fetching all categories
+2026-06-18T09:37:17.609+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-8] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T09:37:17.898+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-4] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T09:37:17.898+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-10] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T09:37:17.898+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] c.w.service.impl.CategoryServiceImpl     : Fetching all categories
+2026-06-18T12:39:52.935+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] com.wipro.service.impl.UserServiceImpl   : Login attempt for email: mary@example.com
+2026-06-18T12:39:53.088+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] com.wipro.service.impl.UserServiceImpl   : Login successful for email: mary@example.com
+2026-06-18T12:39:53.115+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-4] com.wipro.service.impl.UserServiceImpl   : Fetching all users
+2026-06-18T12:39:53.208+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-7] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:39:53.217+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-10] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:39:53.217+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] c.w.service.impl.CategoryServiceImpl     : Fetching all categories
+2026-06-18T12:39:53.237+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-4] c.w.service.impl.CategoryServiceImpl     : Fetching all categories
+2026-06-18T12:39:53.247+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-1] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:39:53.247+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-8] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:40:02.174+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-7] com.wipro.service.impl.AppServiceImpl    : Fetching app by id: 16
+2026-06-18T12:40:02.174+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-1] c.wipro.service.impl.ReviewServiceImpl   : Fetching reviews for app id: 16
+2026-06-18T12:40:02.174+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-8] c.w.service.impl.DownloadServiceImpl     : Getting total downloads for app id: 16
+2026-06-18T12:40:02.177+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-5] c.w.service.impl.AppVersionServiceImpl   : Fetching versions for app id: 16
+2026-06-18T12:40:02.202+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-2] c.w.service.impl.AppVersionServiceImpl   : Fetching versions for app id: 16
+2026-06-18T12:40:02.202+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] com.wipro.service.impl.AppServiceImpl    : Fetching app by id: 16
+2026-06-18T12:40:02.210+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-6] c.w.service.impl.DownloadServiceImpl     : Getting total downloads for app id: 16
+2026-06-18T12:40:02.219+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-9] c.wipro.service.impl.ReviewServiceImpl   : Fetching reviews for app id: 16
+2026-06-18T12:40:02.237+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-10] c.w.service.impl.DownloadServiceImpl     : Fetching downloads for user id: 3
+2026-06-18T12:40:02.262+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-5] c.w.service.impl.DownloadServiceImpl     : Fetching downloads for user id: 3
+2026-06-18T12:40:18.312+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-1] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:40:18.312+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-7] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:40:18.312+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-8] c.w.service.impl.CategoryServiceImpl     : Fetching all categories
+2026-06-18T12:40:18.330+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-2] c.w.service.impl.CategoryServiceImpl     : Fetching all categories
+2026-06-18T12:40:18.338+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:40:18.338+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-6] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:40:21.208+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-4] c.w.service.impl.DownloadServiceImpl     : Getting total downloads for app id: 13
+2026-06-18T12:40:21.208+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-9] c.w.service.impl.AppVersionServiceImpl   : Fetching versions for app id: 13
+2026-06-18T12:40:21.208+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] com.wipro.service.impl.AppServiceImpl    : Fetching app by id: 13
+2026-06-18T12:40:21.208+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-6] c.wipro.service.impl.ReviewServiceImpl   : Fetching reviews for app id: 13
+2026-06-18T12:40:21.228+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-7] c.w.service.impl.DownloadServiceImpl     : Getting total downloads for app id: 13
+2026-06-18T12:40:21.228+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-8] c.w.service.impl.AppVersionServiceImpl   : Fetching versions for app id: 13
+2026-06-18T12:40:21.228+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-5] c.wipro.service.impl.ReviewServiceImpl   : Fetching reviews for app id: 13
+2026-06-18T12:40:21.228+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-10] com.wipro.service.impl.AppServiceImpl    : Fetching app by id: 13
+2026-06-18T12:40:21.231+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-1] c.w.service.impl.DownloadServiceImpl     : Fetching downloads for user id: 3
+2026-06-18T12:40:21.271+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-2] c.w.service.impl.DownloadServiceImpl     : Fetching downloads for user id: 3
+2026-06-18T12:40:27.559+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-3] c.w.service.impl.CategoryServiceImpl     : Fetching all categories
+2026-06-18T12:40:27.559+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-9] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:40:27.559+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-4] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:40:27.578+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-6] c.w.service.impl.CategoryServiceImpl     : Fetching all categories
+2026-06-18T12:40:27.588+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-7] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T12:40:27.588+05:30  INFO 31060 --- [appverse-ai] [http-nio-8080-exec-10] com.wipro.service.impl.AppServiceImpl    : Fetching all apps
+2026-06-18T17:52:39.803+05:30  INFO 31060 --- [appverse-ai] [RMI TCP Connection(516)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-06-18T17:52:40.113+05:30  INFO 31060 --- [appverse-ai] [RMI TCP Connection(516)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-18T17:52:40.187+05:30  INFO 31060 --- [appverse-ai] [RMI TCP Connection(516)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-18T17:52:40.219+05:30  INFO 31060 --- [appverse-ai] [RMI TCP Connection(516)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
